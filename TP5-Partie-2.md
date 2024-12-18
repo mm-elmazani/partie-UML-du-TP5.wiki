@@ -9,6 +9,7 @@ Ce travail se concentre sur la modélisation UML et l'implémentation en Python.
    - Composition
    - Association
 3. Tester le code Python pour s'assurer de sa conformité avec les diagrammes UML.
+4. [Vidéo](https://youtu.be/w46oP_ym4eA) de démo du travail
 
 ---
 
@@ -39,7 +40,7 @@ Ce travail se concentre sur la modélisation UML et l'implémentation en Python.
 ---
 
 ## **Implémentation Python**
-Les diagrammes UML ont été traduits en Python dans trois fichiers distincts :
+Les diagrammes UML ont été traduits en Python dans trois fichiers distincts ( [les fichiers](https://github.com/mm-elmazani/partie-UML-du-TP5) ) :
 1. **`animal.py`** : Implémente la structure des animaux avec leurs relations de composition (tête, corps, membres) et leur héritage (herbivore, carnivore).
 2. **`classe.py`** : Modélise une classe avec son professeur, ses élèves, et leurs dossiers respectifs.
 3. **`email.py`** : Représente un email avec ses fichiers joints et ses fonctionnalités de gestion.
@@ -52,6 +53,7 @@ Les diagrammes UML ont été traduits en Python dans trois fichiers distincts :
   - Création d'instances des classes principales.
   - Vérification des relations entre les classes (composition, association, héritage).
   - Gestion des cas spécifiques, comme l'ajout ou le retrait d'éléments.
+
 
 ---
 
