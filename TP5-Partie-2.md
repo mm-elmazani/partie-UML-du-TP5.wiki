@@ -17,12 +17,19 @@ Ce travail se concentre sur la modélisation UML et l'implémentation en Python.
    - Les animaux sont soit des herbivores, soit des carnivores.
    - Chaque animal est composé d'une tête, d'un corps et de membres, et possède un habitat.
 
+![by me -  Animal](https://github.com/user-attachments/assets/949cbd27-c937-4919-a4bf-6e8ac65dd149)
+
+
 2. **Classe** :
    - Une classe est définie par un professeur et un maximum de 30 élèves.
    - Chaque professeur et élève possède un dossier personnel contenant leurs informations.
 
+![by me -  classe](https://github.com/user-attachments/assets/a5724585-9dd6-4e9f-97d1-5ac1530df334)
+
 3. **Email** :
    - Un email contient un titre, un texte, un expéditeur, un destinataire, et peut inclure des fichiers joints.
+
+![by me - email](https://github.com/user-attachments/assets/372642fa-a1b0-43bc-8706-581a745b9121)
 
 ---
 
